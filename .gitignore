@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Recorded / test video outputs (e.g. from --out clip.mp4)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+GESTURES_AND_STAGES_GUIDE.txt

@@ -1,0 +1,5 @@
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+numpy<2
+protobuf==4.25.3
+attrs>=23.0
